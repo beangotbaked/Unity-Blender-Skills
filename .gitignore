@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+*.blend1
+.DS_Store
+Thumbs.db
+# Unity .meta files are generated when the bridge is copied into a project
+*.meta

@@ -1,0 +1,12 @@
+{
+  "name": "blender-unity-skills",
+  "owner": { "name": "Blender/Unity Skills contributors" },
+  "plugins": [
+    {
+      "name": "blender-unity-skills",
+      "source": "./",
+      "description": "Blender MCP + Unity MCP slash commands for game dev and VR optimization.",
+      "version": "1.0.0"
+    }
+  ]
+}

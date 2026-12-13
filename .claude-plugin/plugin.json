@@ -1,0 +1,9 @@
+{
+  "name": "blender-unity-skills",
+  "version": "1.0.0",
+  "description": "Blender/Unity Skills: slash commands, Blender scripts and a Unity Editor bridge for Blender MCP + Unity MCP game development (QC, FBX/prefab pipeline, tiered VR optimization, LODs, pivots, VFX, SFX, options menu, scene audits).",
+  "author": { "name": "Blender/Unity Skills contributors" },
+  "license": "MIT",
+  "keywords": ["blender", "unity", "mcp", "vr", "quest", "gamedev", "optimization", "fbx"],
+  "commands": "./.claude/commands/"
+}
