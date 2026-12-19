@@ -5,3 +5,50 @@ __pycache__/
 Thumbs.db
 # Unity .meta files are generated when the bridge is copied into a project
 *.meta
+.video-ref-cache/
+*.video-ref-cache/
+
+# Temporary video downloads
+*.mp4
+*.mkv
+*.webm
+*.avi
+*.mov
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual environments
+venv/
+ENV/
+env/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
